@@ -3,28 +3,28 @@
 class Croft < Formula
   desc "VSCode-style TUI written in Rust"
   homepage "https://github.com/vitali87/croft"
-  version "0.2.314"
+  version "0.2.351"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/vitali87/croft/releases/download/v0.2.314/croft-aarch64-apple-darwin.tar.gz"
-      sha256 "75a06bd1a765522024c98986ee1e67ca9cca84ecf7397059f77f34a6e15a12dc"
+      url "https://github.com/vitali87/croft/releases/download/v0.2.351/croft-aarch64-apple-darwin.tar.gz"
+      sha256 "3c0fb5ee621249deef9268e62dd19da11802e156920d4785737418cc07028c2d"
     end
     on_intel do
-      url "https://github.com/vitali87/croft/releases/download/v0.2.314/croft-x86_64-apple-darwin.tar.gz"
-      sha256 "57dfa88501a20e13c7beee5793d53540461bf719e404cb5c5a1369f159f1769d"
+      url "https://github.com/vitali87/croft/releases/download/v0.2.351/croft-x86_64-apple-darwin.tar.gz"
+      sha256 "6476d5597b7180ce3ad28217058f4ccdfab1f283b48ac971a1ca50fa76a1f4be"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vitali87/croft/releases/download/v0.2.314/croft-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "0bff13a9d5f2acc4ea1269739589dd73be1eca0ed9a3d42be1df692ba7822418"
+      url "https://github.com/vitali87/croft/releases/download/v0.2.351/croft-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "03b6790fc068c6e1301a436f67a16720fd32b2e01285fb3308d4ae3e96255cc3"
     end
     on_intel do
-      url "https://github.com/vitali87/croft/releases/download/v0.2.314/croft-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "fba38729acbec72d73f4d4f81296c3c6334caddd6a0d2af72936ff2c11e5add3"
+      url "https://github.com/vitali87/croft/releases/download/v0.2.351/croft-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "00f01443a899eca1e39038dd2f8f0c9db995143898717c5bd69caa9e449a7232"
     end
   end
 
